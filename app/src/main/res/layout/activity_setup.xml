@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Setup"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/blue_dark"/>
+
+        <EditText
+            android:id="@+id/etRoofArea"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Roof Area"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etTank"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Tank Capacity"
+            android:layout_marginTop="15dp"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etRunoff"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Runoff Coefficient"
+            android:layout_marginTop="15dp"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save &amp; Continue"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/blue_primary"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
